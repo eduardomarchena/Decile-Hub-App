@@ -4,7 +4,7 @@ Founder of EAMS Capital (angel syndicate). Co-Founder & CSO of AMET Internationa
 
 This repo accompanies my application for the **Associate, Fundraising & Operations** role at Decile Capital. Three things inside:
 
-1. **[📝 Cover Letter](COVER_LETTER.md)** — why me for this role
+1. **[📝 Cover Letter](COVER_LETTER.pdf)** — why me for this role
 2. **The CRM I built** — with screenshots and a build write-up (below)
 3. **[📄 Resume (PDF)](EM_Resume_DecileCapital.pdf)**
 
